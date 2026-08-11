@@ -7,6 +7,7 @@ import { useRef } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Cocktails from "@/components/Cocktails"
+import About from "@/components/About"
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -16,6 +17,7 @@ const Home = () => {
       <Navbar />
       <Hero />
       <Cocktails />
+      <About />
     </main>
   )
 }
