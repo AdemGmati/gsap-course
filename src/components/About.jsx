@@ -1,3 +1,6 @@
+'use client'
+
+
 import gsap from 'gsap';
 import { SplitText} from 'gsap/all'
 import { useGSAP } from '@gsap/react'
